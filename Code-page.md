@@ -1,6 +1,6 @@
 Cubically uses a custom code page. This means that its commands can be considered to take one byte apiece, even though many of them are Unicode characters.
 
-The code page is incomplete. It is not actually implemented in Cubically yet. Nothing after 0x7F is from Cubically, and is just leftover from [Charcoal](//github.com/somebody1234/Charcoal/wiki/Code-page), which I copied this from.
+The code page is incomplete. Nothing after 0x7F is for Cubically, and is just leftover from [Charcoal](//github.com/somebody1234/Charcoal/wiki/Code-page), which I copied this from.
 
 |       |\_0|\_1|\_2|\_3|\_4|\_5|\_6|\_7|\_8|\_9|\_A|\_B|\_C|\_D|\_E|\_F
 |-------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---
