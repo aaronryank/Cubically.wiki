@@ -1,0 +1,44 @@
+`RnX` means:
+
+ > perform X clockwise right turns on the n'th layer inward from the right face
+
+Examples:
+
+    Code: R⁰2 (equivalent to R2)
+    Cube (3x3): 
+       005
+       005
+       005
+    111224333244
+    111224333244
+    111224333244
+       550
+       550
+       550
+
+    Code: R¹2
+    Cube (3x3):
+       050
+       050
+       050
+    111242333424
+    111242333424
+    111242333424
+       505
+       505
+       505
+    Cube (4x4):
+        0050
+        0050
+        0050
+        0050
+    1111224233334244
+    1111224233334244
+    1111224233334244
+    1111224233334244
+        5505
+        5505
+        5505
+        5505
+
+If `n` is larger than or equal to the size of the cube, it will act as a no-op. For example, `R³2` on a 3x3x3 would be a no-op, but on a 4x4x4, it would turn the third face inward from the right face.
