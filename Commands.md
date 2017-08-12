@@ -20,6 +20,7 @@ Face turns may also be called like `RnX`, where `n` is a Unicode superscript num
 |`-`|add all values of specified face together, subtract from notepad value, write result on notepad|^|
 |`*`|add all values of specified face together, multiply by notepad value, write result on notepad|^|
 |`/`|add all values of specified face together, divide notepad value by, write result on notepad|^|
+|`_`|set notepad to (notepad modulo faceval)|^|
 |`^`|set the notepad value to `pow(notepad, faceval)`|^|
 |`=`|compare notepad and specified face for equality, write result on notepad|^|
 |`<`|set the notepad to (notepad < faceval)|^|
@@ -68,6 +69,5 @@ These commands are not guaranteed to stay in Cubically; they will be removed if 
 |Command|Description|Arguments|
 |-|-|-|
 |`` ` ``|set notepad to (notepad XOR faceval) where faceval is the sum of all values on the specified face|face index (0-7)|
-|`_`|set notepad to (notepad modulo faceval)|^|
 |`"`|set notepad to (notepad bitwise-and faceval)|^|
 |`\|`|set notepad to (notepad bitwise-or faceval)|^|
