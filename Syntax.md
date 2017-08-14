@@ -2,4 +2,4 @@ A non-integer in the source code will set the command to that character. Each in
 
 For example, `Y0` executes the command `Y` with argument `0`. `Y015` executes `Y` with `0`, then with `1`, then with `5`.
 
-Certain commands can be executed with no arguments (called implicit commands), and are called when another command is read, such as `$` (read integer as input). See commands below for more info.
+Certain commands can be executed with no arguments (called implicit commands), and are called when another command is read, such as `$` (read integer as input). See [Commands](Commands) for more info.

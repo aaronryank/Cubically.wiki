@@ -6,3 +6,6 @@
 |3|right|green|
 |4|back|blue|
 |5|down (bottom)|yellow|
+|6|notepad|N/A|
+|7|input buffer|N/A|
+|8|cube is solved (true/false)|N/A|

@@ -1,4 +1,4 @@
-`RnX` means:
+`RnX`, where `n` is a subscript number, means:
 
  > perform X clockwise right turns on the n'th layer inward from the right face
 

@@ -8,10 +8,13 @@
 |`D`|turn bottom cube face clockwise 90°|number of turns|
 |`F`|turn front cube face clockwise 90°|number of turns|
 |`B`|turn back cube face clockwise 90°|number of turns|
+|`M`|turn the middle face (left-oriented) clockwise 90&deg;|number of turns|
+|`E`|turn the middle face (down-oriented) clockwise 90&deg;|number of turns|
+|`S`|turn the middle face (front-oriented) clockwise 90&deg;|number of turns|
 
-Face turns may also be called like `RnX`, where `n` is a Unicode superscript number (or combination of numbers) from the first 10 bytes of [Cubically's code page](https://github.com/aaronryank/cubically/wiki/Code-page). For more information, see [Inner layer turns](https://github.com/aaronryank/cubically/wiki/Inner-layer-turns).
+Face turns may also be called with a Unicode subscript number (or a combination of numbers) from bytes 0x10 through 0x19 of [Cubically's code page](https://github.com/aaronryank/cubically/wiki/Code-page). For more information, see [Inner layer turns](https://github.com/aaronryank/cubically/wiki/Inner-layer-turns).
 
-### General
+### General/math
 
 |Command|Description|Arguments|
 |-|-|-|
