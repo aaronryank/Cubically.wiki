@@ -2,12 +2,12 @@
 
 |Command|Description|Arguments|
 |-|-|-|
-|`R`|turn right cube face clockwise 90°|number of turns|
-|`L`|turn left cube face clockwise 90°|number of turns|
-|`U`|turn top cube face clockwise 90°|number of turns|
-|`D`|turn bottom cube face clockwise 90°|number of turns|
-|`F`|turn front cube face clockwise 90°|number of turns|
-|`B`|turn back cube face clockwise 90°|number of turns|
+|`R`|turn right cube face clockwise 90&deg;|number of turns|
+|`L`|turn left cube face clockwise 90&deg;|number of turns|
+|`U`|turn top cube face clockwise 90&deg;|number of turns|
+|`D`|turn bottom cube face clockwise 90&deg;|number of turns|
+|`F`|turn front cube face clockwise 90&deg;|number of turns|
+|`B`|turn back cube face clockwise 90&deg;|number of turns|
 |`M`|turn the middle face (left-oriented) clockwise 90&deg;|number of turns|
 |`E`|turn the middle face (down-oriented) clockwise 90&deg;|number of turns|
 |`S`|turn the middle face (front-oriented) clockwise 90&deg;|number of turns|
