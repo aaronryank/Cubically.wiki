@@ -24,14 +24,15 @@ Face turns may also be called with a Unicode subscript number (or a combination 
 |`*`|add all values of specified face together, multiply by notepad value, write result on notepad|^|
 |`/`|add all values of specified face together, divide notepad value by, write result on notepad|^|
 |`_`|set notepad to (notepad modulo faceval)|^|
-|`^`|set the notepad value to `pow(notepad, faceval)`|^|
+|`^`|set the notepad value to (notepad ^ faceval) where ^ represents the exponent|^|
 |`=`|compare notepad and specified face for equality, write result on notepad|^|
 |`<`|set the notepad to (notepad < faceval)|^|
 |`>`|set the notepad to (notepad > faceval)|^|
-|<code>&#x22bb;</code>|set the notepad to (notepad XOR faceval)|^|
+|<code>&#x2295;</code>|set the notepad to (notepad ^ faceval) where ^ represents the logical XOR|^|
 |<code>&laquo;</code>|set the notepad to (notepad << faceval)|^|
 |<code>&raquo;</code>|set the notepad to (notepad >> faceval)|^|
-|`\|`|set the notepad to (notepad | faceval) where `\|` represents the bitwise OR|^|
+|<code>&#xb7;</code>|set the notepad to (notepad &#xb7; faceval) where &#xb7; represents the logical AND|^|
+|`\|`|set the notepad to (notepad | faceval) where `\|` represents the logical OR|^|
 |`:`|set notepad to specified face|^|
 
 ### I/O
@@ -68,11 +69,3 @@ A better explanation of loops:
 `!` can also be used as if-else as shown below. This code is equivalent to `if (face 6 is truthy) { ... } else { ... }`
 
     ?6{...}!{...}
-
-# Experimental commands
-
-These commands are not guaranteed to stay in Cubically; they will be removed if more important commands need to be added.
-
-|Command|Description|Arguments|
-|-|-|-|
-|`"`|set notepad to (notepad bitwise-and faceval)|^|
