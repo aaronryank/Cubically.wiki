@@ -1,4 +1,4 @@
-Cubically has an odd memory structure. The memory is a Rubik's cube. Various commands perform operations on this cube, such as turning the right face clockwise by 90 degrees. Other commands perform operations on certain faces of the cube, like adding all values on the top face together and storing them on the notepad (see below).
+Cubically has a unique memory structure. The memory is a Rubik's cube. Various commands perform operations on this cube, such as turning the right face clockwise by 90 degrees. Other commands perform operations on certain faces of the cube, like adding all values on the top face together and storing them on the notepad (see below).
 
 The six faces of the cube are initialized with the numbers 0 through 5, like this:
 
@@ -24,6 +24,8 @@ After performing a clockwise 90° turn on the right face, the memory cube would 
        554
        554
 
-To make Cubically an (almost) usable language, there is one other piece of memory: the "notepad", which is a single-value register. This can store one value at a time. Performing a command on the nonexistent sixth face index will perform the command on memory.
+To make Cubically an (almost) usable language, there is one piece of fully read-writeable memory: the "notepad", which is a single-value register. This can store one value at a time. Performing a command on the nonexistent sixth face index will perform the command on the notepad. So, for example, `+6` will add the notepad to itself.
 
 Input is performed using the nonexistent seventh-indexed face. When input is read it is stored there and can be accessed by all commands that access face indexes. It is not changed until input is read again. It is initialized to zero.
+
+The 8th indexed face contains a non-writeable boolean. It is always true if the cube is solved, and always false otherwise.
