@@ -28,6 +28,7 @@ Face turns may also be called with a Unicode subscript number (or a combination 
 |`=`|compare notepad and specified face for equality, write result on notepad|^|
 |`<`|set the notepad to (notepad < faceval)|^|
 |`>`|set the notepad to (notepad > faceval)|^|
+|<code>&#x22bb;</code>|set the notepad to (notepad XOR faceval)|^|
 |`:`|set notepad to specified face|^|
 
 ### I/O
