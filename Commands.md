@@ -31,7 +31,7 @@ Face turns may also be called with a Unicode subscript number (or a combination 
 |<code>&#x22bb;</code>|set the notepad to (notepad XOR faceval)|^|
 |<code>&laquo;</code>|set the notepad to (notepad << faceval)|^|
 |<code>&raquo;</code>|set the notepad to (notepad >> faceval)|^|
-|`\|` set the notepad to (notepad | faceval) where `\|` represents the bitwise OR|^|
+|`\|`|set the notepad to (notepad | faceval) where `\|` represents the bitwise OR|^|
 |`:`|set notepad to specified face|^|
 
 ### I/O
