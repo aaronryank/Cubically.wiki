@@ -29,6 +29,8 @@ Face turns may also be called with a Unicode subscript number (or a combination 
 |`<`|set the notepad to (notepad < faceval)|^|
 |`>`|set the notepad to (notepad > faceval)|^|
 |<code>&#x22bb;</code>|set the notepad to (notepad XOR faceval)|^|
+|<code>&laquo;</code>|set the notepad to (notepad << faceval)|^|
+|<code>&raquo;</code>|set the notepad to (notepad >> faceval)|^|
 |`:`|set notepad to specified face|^|
 
 ### I/O
@@ -72,6 +74,5 @@ These commands are not guaranteed to stay in Cubically; they will be removed if 
 
 |Command|Description|Arguments|
 |-|-|-|
-|`` ` ``|set notepad to (notepad XOR faceval) where faceval is the sum of all values on the specified face|face index (0-7)|
 |`"`|set notepad to (notepad bitwise-and faceval)|^|
 |`\|`|set notepad to (notepad bitwise-or faceval)|^|
