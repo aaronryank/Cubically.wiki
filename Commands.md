@@ -2,15 +2,15 @@
 
 |Command|Description|Arguments|
 |-|-|-|
-|`R`|turn right cube face clockwise 90&deg;|number of turns|
-|`L`|turn left cube face clockwise 90&deg;|number of turns|
-|`U`|turn top cube face clockwise 90&deg;|number of turns|
-|`D`|turn bottom cube face clockwise 90&deg;|number of turns|
-|`F`|turn front cube face clockwise 90&deg;|number of turns|
-|`B`|turn back cube face clockwise 90&deg;|number of turns|
-|`M`|turn the middle face (left-oriented) clockwise 90&deg;|number of turns|
-|`E`|turn the middle face (down-oriented) clockwise 90&deg;|number of turns|
-|`S`|turn the middle face (front-oriented) clockwise 90&deg;|number of turns|
+|`R`|turn right cube face clockwise 90&deg;|number of turns, `'` for 3, implicit for 1|
+|`L`|turn left cube face clockwise 90&deg;|^|
+|`U`|turn top cube face clockwise 90&deg;|^|
+|`D`|turn bottom cube face clockwise 90&deg;|^|
+|`F`|turn front cube face clockwise 90&deg;|^|
+|`B`|turn back cube face clockwise 90&deg;|^|
+|`M`|turn the middle face (left-oriented) clockwise 90&deg;|^|
+|`E`|turn the middle face (down-oriented) clockwise 90&deg;|^|
+|`S`|turn the middle face (front-oriented) clockwise 90&deg;|^|
 
 Face turns may also be called with a Unicode subscript/superscript number (or a combination of numbers) from [Cubically's code page](https://github.com/aaronryank/cubically/wiki/Code-page). For more information, see [Inner layer turns](https://github.com/aaronryank/cubically/wiki/Inner-layer-turns).
 
@@ -41,8 +41,8 @@ Face turns may also be called with a Unicode subscript/superscript number (or a 
 |-|-|-|
 |`@`|add all values of specified face together, print as ASCII|face index (0-7)|
 |`%`|add all values of specified face together, print as decimal|^|
-|`$`|input integer, store in input buffer (index 7)|anything or nothing|
-|`~`|input character, store in input buffer (index 7)|anything or nothing|
+|`$`|input integer, store in input buffer (index 7)|implicit. when called with number, perform that many times|
+|`~`|input character, store in input buffer (index 7)|^|
 
 ### Loops
 
