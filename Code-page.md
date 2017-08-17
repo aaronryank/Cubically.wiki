@@ -1,7 +1,5 @@
 Cubically uses a custom code page. This means that its commands can be considered to take one byte apiece, even though many of them are Unicode characters.
 
-The code page is a work in progress. Most bytes after 0x7F are not for Cubically, and are leftover from Charcoal.
-
 |       |\_0|\_1|\_2|\_3|\_4|\_5|\_6|\_7|\_8|\_9|\_A|\_B|\_C|\_D|\_E|\_F|
 |-------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**0\_**|`⁰`|`¹`|`²`|`³`|`⁴`|`⁵`|`⁶`|`⁷`|`⁸`|`⁹`|` `|` `|` `|` `|` `|` `|
