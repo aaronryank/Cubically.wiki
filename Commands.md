@@ -1,55 +1,90 @@
+## Command types
+
+There are three types of commands:
+
+ - Standard commands
+ - Implicit commands
+ - Special commands
+
+Standard commands follow the traditional Cubically syntax - the command sets the default command, and integers call the command with the integer as the argument.
+
+Implicit commands may be called without arguments, and are executed as soon as they are present.
+
+Special commands may be called either implicitly or with arguments. See some commands of type `special` for examples.
+
+## Argument types
+
+There are four types of arguments:
+
+ - Standard integers
+ - Subscript integers
+ - Superscript integers
+ - Double-struck integers
+
+Standard integers simply call the command with its default call type - if the default call type is with face value, then the command will be called with the face sum of the face whose index is specified by the integer. If the default call type is raw integer, then the command will be called with the integer as it appears.
+
+Subscript integers attach to the current command. When a command is called with subscripts attached, it is like calling <code>command<sub>subscript integers</sub></code>. Only certain commands may be called with subscript integers, and each one's behavior differs. See some commands that accept subscript integers for more info.
+
+Superscript integers are similar to subscript integers, except they attach the face sum of the face whose index is specified by the superscript integer. So calling <code>command<sup>0</sup></code> where the top face's sum is 5 is like calling <code>command</sub>5</sub></code>.
+
+Double-struck integers do the same thing as standard integers, but with behavior similar to superscript integers: when a double-struck integer is present, it executes the command (using default call type) with the face sum of the face whose index is specified by the superscript integer. So <code>command&#x1d7d8;</code> where the top face sum is 1 is like calling command with 1.
+
+**Note:** There is a very important difference between subscript and superscript integers. When subscript integers appear next to each other in a command, such as <code>command<sub>12</sub></code>, it will be interpreted as calling the command with subscript 12. So when a subscript integer is present when a previous subscript integer is attached to the same command, the "subscript count" will be multiplied by 10 and incremented by the subscript number. **Superscripts do not do this.** The "subscript count" is *simply incremented* by the face value of the index specified by the superscript integer. Attaching subscripts and superscripts to the same command is not a very good idea.
+
+# Commands
+
 ### Memory
 
-|Command|Description|Arguments|
-|-|-|-|
-|`R`|turn right cube face clockwise 90&deg;|number of turns, `'` for 3, implicit for 1|
-|`L`|turn left cube face clockwise 90&deg;|^|
-|`U`|turn top cube face clockwise 90&deg;|^|
-|`D`|turn bottom cube face clockwise 90&deg;|^|
-|`F`|turn front cube face clockwise 90&deg;|^|
-|`B`|turn back cube face clockwise 90&deg;|^|
-|`M`|turn the middle face (left-oriented) clockwise 90&deg;|^|
-|`E`|turn the middle face (down-oriented) clockwise 90&deg;|^|
-|`S`|turn the middle face (front-oriented) clockwise 90&deg;|^|
+|Command|Type|Description|Call type|Accepts|Arguments|
+|-|-|-|-|-|-|
+|`R`|Special|turn right cube face clockwise 90&deg;|Raw|standard, subscript, superscript, double-struck|number of turns, `'` for 3, implicit for 1|
+|`L`|Special|turn left cube face clockwise 90&deg;|Raw|^|^|
+|`U`|Special|turn top cube face clockwise 90&deg;|Raw|^|^|
+|`D`|Special|turn bottom cube face clockwise 90&deg;|Raw|^|^|
+|`F`|Special|turn front cube face clockwise 90&deg;|Raw|^|^|
+|`B`|Special|turn back cube face clockwise 90&deg;|Raw|^|^|
+|`M`|Special|turn the middle face (left-oriented) clockwise 90&deg;|Raw|^|^|
+|`E`|Special|turn the middle face (down-oriented) clockwise 90&deg;|Raw|^|^|
+|`S`|Special|turn the middle face (front-oriented) clockwise 90&deg;|Raw|^|^|
 
-Face turns may also be called with a Unicode subscript/superscript number (or a combination of numbers) from [Cubically's code page](https://github.com/aaronryank/cubically/wiki/Code-page). For more information, see [Inner layer turns](https://github.com/aaronryank/cubically/wiki/Inner-layer-turns).
+Subscript integers (and superscript face values) denote the layer to be turned. That is, when a face turn is called with subscript `x`, the `x`th layer inward from the face will be rotated instead of just the face.
 
 ### General/math
 
-|Command|Description|Arguments|
-|-|-|-|
-|`&`|exit if specified face sum/value is truthy|face index (0-7)|
-|`+`|add all values of specified face together, add to notepad value, write result on notepad|^|
-|`-`|add all values of specified face together, subtract from notepad value, write result on notepad|^|
-|`*`|add all values of specified face together, multiply by notepad value, write result on notepad|^|
-|`/`|add all values of specified face together, divide notepad value by, write result on notepad|^|
-|`_`|set notepad to (notepad modulo faceval)|^|
-|`^`|set the notepad value to (notepad ^ faceval) where ^ represents the exponent|^|
-|`=`|compare notepad and specified face for equality, write result on notepad|^|
-|`<`|set the notepad to (notepad < faceval)|^|
-|`>`|set the notepad to (notepad > faceval)|^|
-|<code>&#x2295;</code>|set the notepad to (notepad ^ faceval) where ^ represents the logical XOR|^|
-|<code>&laquo;</code>|set the notepad to (notepad << faceval)|^|
-|<code>&raquo;</code>|set the notepad to (notepad >> faceval)|^|
-|<code>&#xb7;</code>|set the notepad to (notepad &#xb7; faceval) where &#xb7; represents the logical AND|^|
-|`\|`|set the notepad to (notepad | faceval) where `\|` represents the logical OR|^|
-|`:`|set notepad to specified face|^|
+|Command|Type|Description|Call type|Accepts|Arguments|
+|-|-|-|-|-|-|
+|`&`|Special|exit if specified face sum/value is truthy|face value|standard|face index (0-8), implicit exits unconditionally|
+|`+`|Standard|add all values of specified face together, add to notepad value, write result on notepad|face value|standard|face index (0-8)|
+|`-`|Standard|add all values of specified face together, subtract from notepad value, write result on notepad|face value|standard|^|
+|`*`|Standard|add all values of specified face together, multiply by notepad value, write result on notepad|face value|standard|^|
+|`/`|Standard|add all values of specified face together, divide notepad value by, write result on notepad|face value|standard|^|
+|`_`|Standard|set notepad to (notepad modulo faceval)|face value|standard|^|
+|`^`|Standard|set the notepad value to (notepad ^ faceval) where ^ represents the exponent|face value|standard|^|
+|`=`|Standard|compare notepad and specified face for equality, write result on notepad|face value|standard||^|
+|`<`|Standard|set the notepad to (notepad < faceval)|face value|standard|^|
+|`>`|Standard|set the notepad to (notepad > faceval)|face value|standard|^|
+|<code>&#x2295;</code>|Standard|set the notepad to (notepad ^ faceval) where ^ represents the logical XOR|face value|standard|^|
+|<code>&laquo;</code>|Standard|set the notepad to (notepad << faceval)|face value|standard|^|
+|<code>&raquo;</code>|Standard|set the notepad to (notepad >> faceval)|face value|standard|^|
+|<code>&#xb7;</code>|Standard|set the notepad to (notepad &#xb7; faceval) where &#xb7; represents the logical AND|face value|standard|^|
+|`\|`|Standard|set the notepad to (notepad | faceval) where `\|` represents the logical OR|face value|standard|^|
+|`:`|Standard|set notepad to specified face index's sum|^|
 
 ### I/O
 
-|Command|Description|Arguments|
-|-|-|-|
-|`@`|add all values of specified face together, print as ASCII|face index (0-7)|
-|`%`|add all values of specified face together, print as decimal|^|
-|`$`|input integer, store in input buffer (index 7)|implicit. when called with number, perform that many times|
-|`~`|input character, store in input buffer (index 7)|^|
+|Command|Type|Description|Call type|Accepts|Arguments|
+|-|-|-|-|-|-|
+|`@`|Standard|add all values of specified face together, print as ASCII|face value|standard|face index (0-7)|
+|`%`|Standard|add all values of specified face together, print as decimal|face value|standard|^|
+|`$`|Standard|input integer, store in input buffer (index 7)|raw|standard|implicit. when called with number, perform that many times|
+|`~`|Standard|input character, store in input buffer (index 7)|raw|standard|^|
 
 ### Loops
 
-|Command|Description|Arguments|
-|-|-|-|
-|`(`|create jump point with arguments. if none, create a point that can be jumped to freely. with face indexes, create a point that can be jumped to if any provided face has a truthy sum.|any number of face indexes (0-7)|
-|`)`|jump back to previous jump point with arguments. if none, jump back if previous jump point can be jumped to. with face indexes, jump to previous point if both it can be jumped to and if every provided face has a truthy sum.|^|
+|Command|Type|Description|Call type|Accepts|Arguments|
+|-|-|-|-|-|-|
+|`(`|Special|create jump point with arguments. if none, create a point that can be jumped to freely. with face indexes, create a point that can be jumped to if any provided face has a truthy sum.|face value|standard|any number of face indexes (0-7)|
+|`)`|Special|jump back to previous jump point with arguments. if none, jump back if previous jump point can be jumped to. with face indexes, jump to previous point if both it can be jumped to and if every provided face has a truthy sum.|face value|standard|^|
 
 A better explanation of loops:
 
@@ -59,13 +94,13 @@ A better explanation of loops:
 
 ### Conditionals
 
-|Command|Description|Arguments|
-|-|-|-|
-|`?`|execute next command or code block if specified face is truthy|face index (0-7)|
-|`!`|execute next command or code block if specified face is falsy. also can be used as if-else statement as specified below|face index (0-7) or nothing|
-|`{`|open a code block|nothing|
-|`}`|close a code block|nothing|
+|Command|Type|Description|Call type|Accepts|Arguments|
+|-|-|-|-|-|-|
+|`?`|Standard|execute next command or code block if specified face is truthy|face value|standard|face index (0-7)|
+|`!`|Special|execute next command or code block if specified face is falsy. also can be used as if-else statement as specified below|face value|standard|face index (0-7) or nothing|
+|`{`|Implicit|open a code block|N/A|N/A|N/A|
+|`}`|Implicit|close a code block|N/A|N/A|N/A|
 
-`!` can also be used as if-else as shown below. This code is equivalent to `if (face 6 is truthy) { ... } else { ... }`
+`!` can also be used as if-else as shown below. This code prints the top face sum if the notepad is truthy, and the bottom face sum if the notepad is falsy:
 
-    ?6{...}!{...}
+    ?6{%0}!{%5}
