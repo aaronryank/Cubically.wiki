@@ -28,4 +28,4 @@ To make Cubically an (almost) usable language, there is one piece of fully read-
 
 Input is performed using the nonexistent seventh-indexed face. When input is read it is stored there and can be accessed by all commands that access face indexes. It is not changed until input is read again. It is initialized to zero.
 
-The 8th indexed face contains a non-writeable boolean. It is always true if the cube is solved, and always false otherwise.
+The 8th indexed face contains a non-writeable boolean. It is always false if the cube is solved, and always true otherwise.
