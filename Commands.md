@@ -74,7 +74,7 @@ Subscript integers (and superscript face values) denote the layer to be turned. 
 
 |Command|Type|Description|Call type|Accepts|Arguments|
 |-|-|-|-|-|-|
-|`@`|Standard|add all values of specified face together, print as ASCII|face value|standard|face index (0-7)|
+|`@`|Standard|add all values of specified face together, print as ASCII|face value|standard|face index (0-7), implicit for 6|
 |`%`|Standard|add all values of specified face together, print as decimal|face value|standard|^|
 |`$`|Standard|input integer, store in input buffer (index 7)|raw|standard|implicit. when called with number, perform that many times|
 |`~`|Standard|input character, store in input buffer (index 7)|raw|standard|^|
