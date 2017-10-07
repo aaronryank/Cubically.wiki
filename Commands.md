@@ -12,7 +12,7 @@ Implicit commands may be called without arguments, and are executed as soon as t
 
 Special commands may be called either implicitly or with arguments. See some commands of type `special` for examples.
 
-If a command does not have defined behavior for being called implicitly it will be called with the notepad value - so `+` implicitly will call `+6` (double the notepad).
+If a command does not have defined behavior for being called implicitly it will be called with the notepad value - so calling `+` implicitly will call `+6` (double the notepad).
 
 ## Argument types
 
