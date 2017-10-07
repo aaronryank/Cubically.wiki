@@ -23,7 +23,7 @@ There are four types of arguments:
 
 Standard integers simply call the command with its default call type - if the default call type is with face value, then the command will be called with the face sum of the face whose index is specified by the integer. If the default call type is raw integer, then the command will be called with the integer as it appears.
 
-Subscript integers attach to the current command. When a command is called with subscripts attached, it is like calling <code>command<sub>subscript integers</sub></code>. Only certain commands may be called with subscript integers, and each one's behavior differs. See some commands that accept subscript integers for more info.
+Subscript integers attach to the current command. When a command is called with subscripts attached, it is like calling <code>command<sub>subscript integers</sub>(arguments)</code>. Only certain commands may be called with subscript integers, and each one's behavior differs. See some commands that accept subscript integers for more info.
 
 Superscript integers are similar to subscript integers, except they attach the face sum of the face whose index is specified by the superscript integer. So calling <code>command<sup>0</sup></code> where the top face's sum is 5 is like calling <code>command</sub>5</sub></code>.
 
