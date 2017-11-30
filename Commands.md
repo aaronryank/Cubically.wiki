@@ -69,7 +69,7 @@ Subscript integers (and superscript face values) denote the layer to be turned. 
 |<code>&laquo;</code>|Standard|set the notepad to (notepad << faceval)|face value|standard|^|
 |<code>&raquo;</code>|Standard|set the notepad to (notepad >> faceval)|face value|standard|^|
 |<code>&#xb7;</code>|Standard|set the notepad to (notepad &#xb7; faceval) where &#xb7; represents the logical AND|face value|standard|^|
-|`\|`|Standard|set the notepad to (notepad | faceval) where `\|` represents the logical OR|face value|standard|^|
+|`\|`|Standard|set the notepad to (notepad \| faceval) where `\|` represents the logical OR|face value|standard|^|
 |`:`|Standard|set notepad to specified face index's sum|^|
 |`¶`|Standard|Read a string and evaluate it|N/A|standard|None, call implicitly|
 
