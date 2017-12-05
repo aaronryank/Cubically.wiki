@@ -1,1 +1,1 @@
-Copyright (C) [MD XF Technologies](//github.com/xf-technologies)
+Copyright (C) 2017 [MD XF Technologies](//github.com/xf-technologies)
