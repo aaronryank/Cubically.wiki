@@ -103,7 +103,3 @@ A better explanation of loops:
 |`!`|Special|execute next command or code block if specified face is falsy. also can be used as if-else statement as specified below|face value|standard|face index (0-7) or nothing|
 |`{`|Implicit|open a code block|N/A|N/A|N/A|
 |`}`|Implicit|close a code block|N/A|N/A|N/A|
-
-`!` can also be used as if-else as shown below. This code prints the top face sum if the notepad is truthy, and the bottom face sum if the notepad is falsy:
-
-    ?6{%0}!{%5}
