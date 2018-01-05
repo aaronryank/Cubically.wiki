@@ -27,11 +27,9 @@ Standard integers simply call the command with its default call type - if the de
 
 Subscript integers attach to the current command. When a command is called with subscripts attached, the subscripts act as a second argument, so <code>command<sub>subscript integers</sub>(arguments)</code> acts as <code>command(arguments,subscripts)</code>. Only certain commands may be called with subscript integers, and each command's behavior differs. See some commands that accept subscript integers for more info.
 
-Superscript integers are similar to subscript integers, except they attach the face sum of the face whose index is specified by the superscript integer. So calling <code>command<sup>0</sup>(arguments)</code> where the top face's sum is 5 is like calling <code>command</sub>5</sub>(arguments)</code>.
+Superscript integers are similar to subscript integers, except they attach the face sum of the face whose index is specified by the superscript integer. So calling <code>command<sup>0</sup>(arguments)</code> where the top face's sum is 5 is like calling <code>command<sub>5</sub>(arguments)</code>.
 
-When a double-struck integer is present, it executes the command (using default call type) with the face sum of the face whose index is specified by the double-struct integer. So <code>command&#x1d7d8;</code> where the top face sum is 1 is like calling command with raw integer 1.
-
-**Note:** There is a very important difference between subscript and superscript integers. When subscript integers appear next to each other in a command, such as <code>command<sub>12</sub></code>, it will be interpreted as calling the command with subscript 12. So when a subscript integer is present when a previous subscript integer is attached to the same command, the "subscript count" will be multiplied by 10 and incremented by the subscript number. **Superscripts do not do this.** The "subscript count" is *simply incremented* by the face value of the index specified by the superscript integer. Attaching subscripts and superscripts to the same command is not a very good idea.
+When a double-struck integer is present, it executes the command (using default call type) with the face sum of the face whose index is specified by the double-struct integer. So <code>command&#x1d7d8;</code> where the top face sum is 1 is like calling `command` with raw integer 1.
 
 # Commands
 
