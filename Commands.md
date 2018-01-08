@@ -104,6 +104,8 @@ A better explanation of loops:
 
 ### Functions
 
+|Command|Type|Description|Call type|Accepts|Arguments|
+|-|-|-|-|-|-|
 |`f`|Standard|execute function specified in argument|raw|standard|function to call|
 
 See [Functions](//github.com/aaronryank/cubically/wiki/Functions) for more information.
