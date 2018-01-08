@@ -101,3 +101,9 @@ A better explanation of loops:
 |`!`|Special|execute next command or code block if specified face is falsy. also can be used as if-else statement as specified below|face value|standard|face index (0-7) or nothing|
 |`{`|Implicit|open a code block|N/A|N/A|N/A|
 |`}`|Implicit|close a code block|N/A|N/A|N/A|
+
+### Functions
+
+|`f`|Standard|execute function specified in argument|raw|standard|function to call|
+
+See [Functions](//github.com/aaronryank/cubically/wiki/Functions) for more information.
