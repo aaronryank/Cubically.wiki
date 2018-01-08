@@ -8,10 +8,6 @@ This defines function 1 as `R2L2`, function 2 as `U2D2`, and function 3 as `F2B2
     ⇒U2D2
     ⇒F2B2
 
-You can also give functions custom integer-names. For example, this defines function 5 as `RLUD`:
-
-    ⇒5RLUD
-
 Functions are called with the `f` command. For example, this code executes `R2L2U2D2F2B2`:
 
     ⇒ R2L2
