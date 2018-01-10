@@ -1,4 +1,4 @@
-`RnX`, where `n` is a subscript number, means:
+`RₙX`, where `n` is a subscript number, means:
 
  > perform X clockwise right turns on the n'th layer inward from the right face
 
@@ -43,7 +43,7 @@ Examples:
 
 If `n` is larger than or equal to the size of the cube, it will act as a no-op. For example, `R³2` on a 3x3x3 would be a no-op, but on a 4x4x4, it would turn the third face inward from the right face.
 
-`RnX`, where `n` is a superscript number, means:
+`RⁿX`, where `n` is a superscript number, means:
 
  > perform X clockwise turns on the m'th layer inward from the right face, where m is the face sum of n-indexed face
  
