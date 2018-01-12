@@ -5,7 +5,7 @@ Cubically's syntax is simple:
      2     call X with argument 2
       Y    set command to Y
        3   call Y with argument 3
-        7  call Y with argument 4
+        7  call Y with argument 7
 
 A non-digit (outside of ASCII 0x30 - 0x39) in the source code will set the command to that character. Each integer will execute the previous command, using that integer as an argument. There is no way to pass a value outside the range `0..9` to a command.
 
