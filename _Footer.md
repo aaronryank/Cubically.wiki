@@ -1,1 +1,1 @@
-Copyright (C) 2017-2018 MD XF.
+Copyright (C) 2017-2018 MD XF
