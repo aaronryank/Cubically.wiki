@@ -1,4 +1,4 @@
-Cubically's documentation has [moved](//cubically.github.io/docs)! The code page is kept here for a quick reference:
+Cubically's documentation has [moved](//cubically.github.io/docs)! The [code page](https://github.com/Cubically/docs/blob/master/codepage.md) is kept here for a quick reference:
 
 |       |\_0|\_1|\_2|\_3|\_4|\_5|\_6|\_7|\_8|\_9|\_A|\_B|\_C|\_D|\_E|\_F|
 |-------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
